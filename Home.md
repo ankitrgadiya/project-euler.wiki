@@ -22,4 +22,4 @@ results with others over there.
 you’ve not solved problem on your own, then I recommend to first give a proper
 try before looking at my solution.
 
-* [Problem 1: Multiples of 3 or 5](Problem-1:-Multiples-of-3-and-5)
+* [[Problem 1: Multiples of 3 or 5|Problem-1:-Multiples-of-3-and-5]]
