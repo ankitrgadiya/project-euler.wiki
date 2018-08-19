@@ -31,7 +31,7 @@ print(sumOfMultiples(3) + sumOfMultiples(5) - sumOfMultiples(15))
 
 But, there exist a way to drastically reduce the complexity. Multiples of any number are an Arithmetic Progression with difference being the number itself. And there exist a formula to calculate Sum of Arithmetic Progression.
 
-![Math](https://user-images.githubusercontent.com/18071765/43095991-344365ca-8ed5-11e8-8873-4687edec1f09.png)
+![Equations](https://i.imgur.com/GG7WVYJ.png)
 
 Using this formula to calculate sum of the multiples, means the program can run in constant time as it do not depend on the size of limit or the numbers and hence we get complexity O(1).
 
